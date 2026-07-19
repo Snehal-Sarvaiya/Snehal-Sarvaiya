@@ -1,16 +1,71 @@
-## Hi there 👋
+# Hi there! 👋 I'm Snehal Sarvaiya
 
-<!--
-**Snehal-Sarvaiya/Snehal-Sarvaiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electronics & Communication Engineering (ECE) Student  
+💻 Passionate about Embedded Systems, Digital Electronics & Programming, VLSI 
+🌱 Currently learning Digital Electronics, C Programming, and Embedded C, Verilog & VHDL
+🚀 Preparing for Core Electronics and Embedded Systems, VLSI placements
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 ECE Student
+- 💡 Interested in Digital Electronics, Microcontrollers, and Embedded Systems
+- 🔭 Currently building projects to improve my practical skills
+- 📚 Learning C, Embedded C, and Electronics fundamentals
+- 🎯 Goal: Become an Embedded Systems Engineer & VLSI Engineer
+
+---
+
+## 🛠️ Skills
+
+### Programming
+- C
+- Basic C++
+- Embedded C (Learning)
+
+### Electronics
+- Digital Electronics
+- Basic Analog Electronics
+- Logic Gates
+- Flip-Flops
+- Counters
+- DAC & ADC Basics
+
+### Tools
+- Git
+- GitHub
+- VS Code
+- Arduino IDE
+- Proteus (Learning)
+
+---
+
+## 📚 Currently Learning
+
+- Digital Electronics
+- Embedded Systems
+- Microcontrollers
+- Data Structures in C
+- PCB Design
+
+---
+
+## 🚀 Projects
+
+Here are some projects you'll find on my GitHub:
+
+- 🔹 Digital Electronics Projects
+- 🔹 C Programming Programs
+- 🔹 Arduino Projects
+- 🔹 Embedded Systems Mini Projects
+
+*(More projects coming soon...)*
+
+---
+
+## 📈 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
